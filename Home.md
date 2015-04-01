@@ -9,14 +9,12 @@ CDI (Context Dependency Injection) ermöglicht es dem Entwickler skalierbare und
 
 Die Kombination von klassischen Reflection-Einsatzgebieten wie z.B. dynamic Proxies mit CDI und Cross-Language Injections zeigen Wege wie man mit wenig Aufwand zur Laufzeit dynamisch rekonfigurierbare Systeme bekommen kann. Zum Schluss werden wir uns ansehen, welchen Einfluss CDI z.B. auf TDD haben kann und wie man den Decorator von CDI verbessern kann.
 
-
-
-# BoonDI
-Bei BoonDI handelt es sich um ein DI Framework. Zu finden ist es unter : 
-Einen kleinen Artikel von mir darüber:[jaxenter - BoonDI](https://jaxenter.de/dependency-injection-mit-boon-di-151)
-
-# Dagger
-Dagger ist ebenfalls ein DI Framework. Zu finden unter : 
-Einen kleinen Artikel von mir darüber:[jaxenter - Dagger](https://jaxenter.de/dependency-injection-mit-dagger-232)
+* BoonDI - [Artikel - BoonDI](https://jaxenter.de/dependency-injection-mit-boon-di-151)
+* Dagger - [Artikel - Dagger](https://jaxenter.de/dependency-injection-mit-dagger-232)
 
 # CDI
+Die Beispiele im Modul CDI basieren auf der Implementierung Weld. Die Verwendung wird mittels jUnit Tests gezeigt.
+Bei Interesse, gibt es weiteres im Projekt: RapidPM.
+
+
+
